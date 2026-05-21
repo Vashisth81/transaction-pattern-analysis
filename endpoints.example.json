@@ -1,0 +1,14 @@
+{
+  "endpoints": [
+    { "path": "/api/users/me",          "method": "GET"  },
+    { "path": "/api/users/1",           "method": "GET"  },
+    { "path": "/api/users/2",           "method": "GET"  },
+    { "path": "/api/transactions",      "method": "GET"  },
+    { "path": "/api/transactions/1",    "method": "GET"  },
+    { "path": "/api/payments",          "method": "GET"  },
+    { "path": "/api/accounts/summary",  "method": "GET"  },
+    { "path": "/api/cards",             "method": "GET"  },
+    { "path": "/api/auth/profile",      "method": "GET"  },
+    { "path": "/api/admin/users",       "method": "GET"  }
+  ]
+}
